@@ -1,0 +1,888 @@
+{
+  "project": "篝火守林 V2 新增素材",
+  "total_files": 35,
+  "all_passed": true,
+  "group_baselines": {
+    "hero": {
+      "ymaxes": {
+        "hero_run_0.png": 237,
+        "hero_run_1.png": 237,
+        "hero_run_2.png": 237,
+        "hero_run_3.png": 237,
+        "hero_hurt.png": 237
+      },
+      "spread_px": 0,
+      "passed": true
+    },
+    "boar": {
+      "ymaxes": {
+        "boar_walk_0.png": 193,
+        "boar_walk_1.png": 193,
+        "boar_windup.png": 193,
+        "boar_charge_0.png": 193,
+        "boar_stun.png": 193
+      },
+      "spread_px": 0,
+      "passed": true
+    },
+    "scout": {
+      "ymaxes": {
+        "scout_walk_0.png": 163,
+        "scout_walk_1.png": 163,
+        "scout_windup.png": 163,
+        "scout_lunge.png": 163,
+        "scout_flee.png": 163
+      },
+      "spread_px": 0,
+      "passed": true
+    }
+  },
+  "assets": {
+    "hero_run_0.png": {
+      "filename": "hero_run_0.png",
+      "type": "sprite",
+      "group": "hero",
+      "width": 260,
+      "height": 244,
+      "mode": "RGBA",
+      "opaque_ratio": 0.3732,
+      "green_ratio": 0.0,
+      "bbox": [
+        13,
+        16,
+        245,
+        237
+      ],
+      "padding": {
+        "left": 13,
+        "top": 16,
+        "right": 14,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "hero_run_1.png": {
+      "filename": "hero_run_1.png",
+      "type": "sprite",
+      "group": "hero",
+      "width": 260,
+      "height": 244,
+      "mode": "RGBA",
+      "opaque_ratio": 0.3764,
+      "green_ratio": 0.0,
+      "bbox": [
+        10,
+        14,
+        249,
+        237
+      ],
+      "padding": {
+        "left": 10,
+        "top": 14,
+        "right": 10,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "hero_run_2.png": {
+      "filename": "hero_run_2.png",
+      "type": "sprite",
+      "group": "hero",
+      "width": 260,
+      "height": 244,
+      "mode": "RGBA",
+      "opaque_ratio": 0.338,
+      "green_ratio": 0.0,
+      "bbox": [
+        42,
+        16,
+        217,
+        237
+      ],
+      "padding": {
+        "left": 42,
+        "top": 16,
+        "right": 42,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "hero_run_3.png": {
+      "filename": "hero_run_3.png",
+      "type": "sprite",
+      "group": "hero",
+      "width": 260,
+      "height": 244,
+      "mode": "RGBA",
+      "opaque_ratio": 0.3891,
+      "green_ratio": 0.0,
+      "bbox": [
+        10,
+        14,
+        248,
+        237
+      ],
+      "padding": {
+        "left": 10,
+        "top": 14,
+        "right": 11,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "hero_hurt.png": {
+      "filename": "hero_hurt.png",
+      "type": "sprite",
+      "group": "hero",
+      "width": 260,
+      "height": 244,
+      "mode": "RGBA",
+      "opaque_ratio": 0.385,
+      "green_ratio": 0.0,
+      "bbox": [
+        6,
+        9,
+        253,
+        237
+      ],
+      "padding": {
+        "left": 6,
+        "top": 9,
+        "right": 6,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "hero_faint.png": {
+      "filename": "hero_faint.png",
+      "type": "sprite",
+      "group": "hero_faint",
+      "width": 300,
+      "height": 160,
+      "mode": "RGBA",
+      "opaque_ratio": 0.4735,
+      "green_ratio": 0.0,
+      "bbox": [
+        16,
+        6,
+        283,
+        153
+      ],
+      "padding": {
+        "left": 16,
+        "top": 6,
+        "right": 16,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "boar_walk_0.png": {
+      "filename": "boar_walk_0.png",
+      "type": "sprite",
+      "group": "boar",
+      "width": 300,
+      "height": 200,
+      "mode": "RGBA",
+      "opaque_ratio": 0.445,
+      "green_ratio": 0.0,
+      "bbox": [
+        21,
+        11,
+        278,
+        193
+      ],
+      "padding": {
+        "left": 21,
+        "top": 11,
+        "right": 21,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "boar_walk_1.png": {
+      "filename": "boar_walk_1.png",
+      "type": "sprite",
+      "group": "boar",
+      "width": 300,
+      "height": 200,
+      "mode": "RGBA",
+      "opaque_ratio": 0.4315,
+      "green_ratio": 0.0,
+      "bbox": [
+        22,
+        12,
+        277,
+        193
+      ],
+      "padding": {
+        "left": 22,
+        "top": 12,
+        "right": 22,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "boar_windup.png": {
+      "filename": "boar_windup.png",
+      "type": "sprite",
+      "group": "boar",
+      "width": 300,
+      "height": 200,
+      "mode": "RGBA",
+      "opaque_ratio": 0.4671,
+      "green_ratio": 0.0,
+      "bbox": [
+        22,
+        6,
+        276,
+        193
+      ],
+      "padding": {
+        "left": 22,
+        "top": 6,
+        "right": 23,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "boar_charge_0.png": {
+      "filename": "boar_charge_0.png",
+      "type": "sprite",
+      "group": "boar",
+      "width": 300,
+      "height": 200,
+      "mode": "RGBA",
+      "opaque_ratio": 0.4183,
+      "green_ratio": 0.0,
+      "bbox": [
+        16,
+        22,
+        283,
+        193
+      ],
+      "padding": {
+        "left": 16,
+        "top": 22,
+        "right": 16,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "boar_stun.png": {
+      "filename": "boar_stun.png",
+      "type": "sprite",
+      "group": "boar",
+      "width": 300,
+      "height": 200,
+      "mode": "RGBA",
+      "opaque_ratio": 0.4157,
+      "green_ratio": 0.0,
+      "bbox": [
+        42,
+        7,
+        257,
+        193
+      ],
+      "padding": {
+        "left": 42,
+        "top": 7,
+        "right": 42,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "scout_walk_0.png": {
+      "filename": "scout_walk_0.png",
+      "type": "sprite",
+      "group": "scout",
+      "width": 300,
+      "height": 170,
+      "mode": "RGBA",
+      "opaque_ratio": 0.339,
+      "green_ratio": 0.0,
+      "bbox": [
+        40,
+        6,
+        259,
+        163
+      ],
+      "padding": {
+        "left": 40,
+        "top": 6,
+        "right": 40,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "scout_walk_1.png": {
+      "filename": "scout_walk_1.png",
+      "type": "sprite",
+      "group": "scout",
+      "width": 300,
+      "height": 170,
+      "mode": "RGBA",
+      "opaque_ratio": 0.3226,
+      "green_ratio": 0.0,
+      "bbox": [
+        40,
+        16,
+        259,
+        163
+      ],
+      "padding": {
+        "left": 40,
+        "top": 16,
+        "right": 40,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "scout_windup.png": {
+      "filename": "scout_windup.png",
+      "type": "sprite",
+      "group": "scout",
+      "width": 300,
+      "height": 170,
+      "mode": "RGBA",
+      "opaque_ratio": 0.3223,
+      "green_ratio": 0.0,
+      "bbox": [
+        36,
+        34,
+        262,
+        163
+      ],
+      "padding": {
+        "left": 36,
+        "top": 34,
+        "right": 37,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "scout_lunge.png": {
+      "filename": "scout_lunge.png",
+      "type": "sprite",
+      "group": "scout",
+      "width": 300,
+      "height": 170,
+      "mode": "RGBA",
+      "opaque_ratio": 0.3103,
+      "green_ratio": 0.0,
+      "bbox": [
+        35,
+        27,
+        263,
+        163
+      ],
+      "padding": {
+        "left": 35,
+        "top": 27,
+        "right": 36,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "scout_flee.png": {
+      "filename": "scout_flee.png",
+      "type": "sprite",
+      "group": "scout",
+      "width": 300,
+      "height": 170,
+      "mode": "RGBA",
+      "opaque_ratio": 0.3057,
+      "green_ratio": 0.0,
+      "bbox": [
+        48,
+        27,
+        251,
+        163
+      ],
+      "padding": {
+        "left": 48,
+        "top": 27,
+        "right": 48,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "chest_old_closed.png": {
+      "filename": "chest_old_closed.png",
+      "type": "sprite",
+      "group": "props",
+      "width": 220,
+      "height": 180,
+      "mode": "RGBA",
+      "opaque_ratio": 0.6568,
+      "green_ratio": 0.0,
+      "bbox": [
+        14,
+        6,
+        204,
+        173
+      ],
+      "padding": {
+        "left": 14,
+        "top": 6,
+        "right": 15,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "chest_old_open.png": {
+      "filename": "chest_old_open.png",
+      "type": "sprite",
+      "group": "props",
+      "width": 220,
+      "height": 200,
+      "mode": "RGBA",
+      "opaque_ratio": 0.5818,
+      "green_ratio": 0.0,
+      "bbox": [
+        19,
+        6,
+        200,
+        193
+      ],
+      "padding": {
+        "left": 19,
+        "top": 6,
+        "right": 19,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "relic_bag.png": {
+      "filename": "relic_bag.png",
+      "type": "sprite",
+      "group": "props",
+      "width": 160,
+      "height": 140,
+      "mode": "RGBA",
+      "opaque_ratio": 0.355,
+      "green_ratio": 0.0,
+      "bbox": [
+        33,
+        6,
+        126,
+        133
+      ],
+      "padding": {
+        "left": 33,
+        "top": 6,
+        "right": 33,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "lost_basket.png": {
+      "filename": "lost_basket.png",
+      "type": "sprite",
+      "group": "props",
+      "width": 160,
+      "height": 140,
+      "mode": "RGBA",
+      "opaque_ratio": 0.4926,
+      "green_ratio": 0.0,
+      "bbox": [
+        23,
+        6,
+        136,
+        133
+      ],
+      "padding": {
+        "left": 23,
+        "top": 6,
+        "right": 23,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "ore_rubble.png": {
+      "filename": "ore_rubble.png",
+      "type": "sprite",
+      "group": "props",
+      "width": 200,
+      "height": 120,
+      "mode": "RGBA",
+      "opaque_ratio": 0.459,
+      "green_ratio": 0.0,
+      "bbox": [
+        13,
+        6,
+        185,
+        113
+      ],
+      "padding": {
+        "left": 13,
+        "top": 6,
+        "right": 14,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "ore_rich.png": {
+      "filename": "ore_rich.png",
+      "type": "sprite",
+      "group": "props",
+      "width": 360,
+      "height": 340,
+      "mode": "RGBA",
+      "opaque_ratio": 0.5952,
+      "green_ratio": 0.0,
+      "bbox": [
+        17,
+        6,
+        342,
+        333
+      ],
+      "padding": {
+        "left": 17,
+        "top": 6,
+        "right": 17,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "icon_axe_tempered.png": {
+      "filename": "icon_axe_tempered.png",
+      "type": "sprite",
+      "group": "icons",
+      "width": 160,
+      "height": 160,
+      "mode": "RGBA",
+      "opaque_ratio": 0.211,
+      "green_ratio": 0.0,
+      "bbox": [
+        12,
+        13,
+        147,
+        145
+      ],
+      "padding": {
+        "left": 12,
+        "top": 13,
+        "right": 12,
+        "bottom": 14
+      },
+      "issues": [],
+      "passed": true
+    },
+    "icon_armor_wolfhide.png": {
+      "filename": "icon_armor_wolfhide.png",
+      "type": "sprite",
+      "group": "icons",
+      "width": 160,
+      "height": 160,
+      "mode": "RGBA",
+      "opaque_ratio": 0.5033,
+      "green_ratio": 0.0,
+      "bbox": [
+        12,
+        13,
+        147,
+        146
+      ],
+      "padding": {
+        "left": 12,
+        "top": 13,
+        "right": 12,
+        "bottom": 13
+      },
+      "issues": [],
+      "passed": true
+    },
+    "icon_boots_redwind.png": {
+      "filename": "icon_boots_redwind.png",
+      "type": "sprite",
+      "group": "icons",
+      "width": 160,
+      "height": 160,
+      "mode": "RGBA",
+      "opaque_ratio": 0.3902,
+      "green_ratio": 0.0,
+      "bbox": [
+        12,
+        22,
+        147,
+        137
+      ],
+      "padding": {
+        "left": 12,
+        "top": 22,
+        "right": 12,
+        "bottom": 22
+      },
+      "issues": [],
+      "passed": true
+    },
+    "icon_charm_flint.png": {
+      "filename": "icon_charm_flint.png",
+      "type": "sprite",
+      "group": "icons",
+      "width": 160,
+      "height": 160,
+      "mode": "RGBA",
+      "opaque_ratio": 0.2098,
+      "green_ratio": 0.0,
+      "bbox": [
+        17,
+        12,
+        141,
+        147
+      ],
+      "padding": {
+        "left": 17,
+        "top": 12,
+        "right": 18,
+        "bottom": 12
+      },
+      "issues": [],
+      "passed": true
+    },
+    "icon_fragment.png": {
+      "filename": "icon_fragment.png",
+      "type": "sprite",
+      "group": "icons",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "opaque_ratio": 0.3329,
+      "green_ratio": 0.0,
+      "bbox": [
+        18,
+        8,
+        76,
+        87
+      ],
+      "padding": {
+        "left": 18,
+        "top": 8,
+        "right": 19,
+        "bottom": 8
+      },
+      "issues": [],
+      "passed": true
+    },
+    "sign_camp.png": {
+      "filename": "sign_camp.png",
+      "type": "sprite",
+      "group": "landmarks",
+      "width": 200,
+      "height": 240,
+      "mode": "RGBA",
+      "opaque_ratio": 0.304,
+      "green_ratio": 0.0,
+      "bbox": [
+        19,
+        6,
+        180,
+        233
+      ],
+      "padding": {
+        "left": 19,
+        "top": 6,
+        "right": 19,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "stele_mist.png": {
+      "filename": "stele_mist.png",
+      "type": "sprite",
+      "group": "landmarks",
+      "width": 220,
+      "height": 300,
+      "mode": "RGBA",
+      "opaque_ratio": 0.5548,
+      "green_ratio": 0.0,
+      "bbox": [
+        31,
+        6,
+        187,
+        293
+      ],
+      "padding": {
+        "left": 31,
+        "top": 6,
+        "right": 32,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "fallen_log.png": {
+      "filename": "fallen_log.png",
+      "type": "sprite",
+      "group": "landmarks",
+      "width": 360,
+      "height": 160,
+      "mode": "RGBA",
+      "opaque_ratio": 0.4795,
+      "green_ratio": 0.0,
+      "bbox": [
+        6,
+        18,
+        353,
+        153
+      ],
+      "padding": {
+        "left": 6,
+        "top": 18,
+        "right": 6,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "thorn_wall.png": {
+      "filename": "thorn_wall.png",
+      "type": "sprite",
+      "group": "landmarks",
+      "width": 300,
+      "height": 260,
+      "mode": "RGBA",
+      "opaque_ratio": 0.5083,
+      "green_ratio": 0.0,
+      "bbox": [
+        6,
+        54,
+        293,
+        253
+      ],
+      "padding": {
+        "left": 6,
+        "top": 54,
+        "right": 6,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "tree_oak_big.png": {
+      "filename": "tree_oak_big.png",
+      "type": "sprite",
+      "group": "landmarks",
+      "width": 260,
+      "height": 420,
+      "mode": "RGBA",
+      "opaque_ratio": 0.3253,
+      "green_ratio": 0.0,
+      "bbox": [
+        6,
+        162,
+        253,
+        413
+      ],
+      "padding": {
+        "left": 6,
+        "top": 162,
+        "right": 6,
+        "bottom": 6
+      },
+      "issues": [],
+      "passed": true
+    },
+    "ground_tile_day.png": {
+      "filename": "ground_tile_day.png",
+      "type": "tile",
+      "group": "tiles",
+      "width": 1024,
+      "height": 260,
+      "mode": "RGBA",
+      "opaque_ratio": 0.8952,
+      "green_ratio": 0.0,
+      "bbox": [
+        0,
+        14,
+        1023,
+        259
+      ],
+      "padding": {
+        "left": 0,
+        "top": 14,
+        "right": 0,
+        "bottom": 0
+      },
+      "seam_delta_e": 1.791,
+      "seam_alpha_diff": 0.285,
+      "issues": [],
+      "passed": true
+    },
+    "ground_tile_night.png": {
+      "filename": "ground_tile_night.png",
+      "type": "tile",
+      "group": "tiles",
+      "width": 1024,
+      "height": 260,
+      "mode": "RGBA",
+      "opaque_ratio": 0.8979,
+      "green_ratio": 0.0,
+      "bbox": [
+        0,
+        14,
+        1023,
+        259
+      ],
+      "padding": {
+        "left": 0,
+        "top": 14,
+        "right": 0,
+        "bottom": 0
+      },
+      "seam_delta_e": 1.839,
+      "seam_alpha_diff": 0.585,
+      "issues": [],
+      "passed": true
+    },
+    "cliff_tile.png": {
+      "filename": "cliff_tile.png",
+      "type": "tile",
+      "group": "tiles",
+      "width": 1024,
+      "height": 200,
+      "mode": "RGBA",
+      "opaque_ratio": 1.0,
+      "green_ratio": 0.0,
+      "bbox": [
+        0,
+        0,
+        1023,
+        199
+      ],
+      "padding": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "seam_delta_e": 1.656,
+      "seam_alpha_diff": 0.0,
+      "issues": [],
+      "passed": true
+    }
+  }
+}

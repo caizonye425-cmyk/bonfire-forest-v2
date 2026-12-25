@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>篝火守林 · 森林守狼潮</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top HUD -->
+    <header class="status">
+      <div class="row">
+        <div class="meter"><i id="life-fill"></i><span id="life"></span></div>
+        <b id="hud-phase"></b>
+        <div class="meter"><i id="hud-hp-fill"></i><span id="hud-hp-text"></span></div>
+      </div>
+      <div class="row"><div id="slots"></div>
+        <button id="exchange">碎片 0/5</button><button id="mode">摇杆</button>
+        <button id="btn-mute" aria-label="静音"></button>
+      </div>
+      <div class="row stock"><span>木 <b id="hud-wood"></b>　矿 <b id="hud-ore"></b></span>
+        <span id="bag"></span></div>
+    </header>
+    <div class="modal-backdrop hidden" id="gear"><section class="modal-card" id="gear-card"></section></div>
+    <button id="asset-error" hidden></button>
+    <!-- Main 2D Canvas Stage -->
+    <main class="stage-wrap">
+      <canvas id="game-canvas"></canvas>
+
+      <!-- Boss HP Overlay -->
+      <div class="boss-bar-wrap hidden" id="boss-bar-wrap">
+        <div class="boss-bar-head">
+          <span id="boss-name">血月狼王</span>
+          <span>首领来袭</span>
+        </div>
+        <div class="boss-hp-track">
+          <div class="boss-hp-fill" id="boss-hp-fill"></div>
+        </div>
+      </div>
+
+      <!-- Voluntary Emergency Fire Rain Button (Night Low HP Only) -->
+      <button type="button" class="emergency-btn hidden" id="btn-emergency-rain">
+        紧急火雨清屏 · 模拟激励
+      </button>
+
+      <!-- Center Phase Announcement Banner -->
+      <div class="phase-banner" id="phase-banner"></div>
+
+      <!-- One-Hand Move Hint -->
+      <div class="touch-hint hidden" id="touch-hint">← 按住左右半屏或滑动移动，靠近自动挥斧 →</div>
+
+      <!-- Title Overlay (transparent center so live camp shines through) -->
+      <section class="title-overlay" id="title-overlay">
+        <div class="title-crest">
+          <div class="title-kicker">秋林远征　·　七夜守望</div>
+          <h1 class="title-name">篝火守林</h1>
+          <div class="title-meta-row">
+            <span class="title-pill" id="title-best">尚未踏入秋林</span>
+            <span class="title-pill ember" id="title-embers">火种 25</span>
+          </div>
+        </div>
+        <div class="title-actions">
+          <button type="button" class="cta-primary" id="btn-start" disabled>开始守林</button>
+          <button type="button" class="cta-secondary" id="btn-open-meta">火种营地（永久强化）</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Dock: Camp Upgrade Mode / Dawn Rogue Card Mode -->
+    <footer class="bottom-panel">
+      <!-- Camp Upgrade Mode -->
+      <div id="dock-camp">
+        <div class="dock-status-row">
+          <div class="dock-status-left">
+            <div class="dock-status-text" id="dock-status-text">松手采集，回营入库 · 守住7夜狼潮</div>
+            <div class="dock-timer-track">
+              <div class="dock-timer-fill" id="dock-timer-fill"></div>
+            </div>
+          </div>
+          <button type="button" class="skip-day-btn hidden" id="btn-skip-day">提前入夜</button>
+        </div>
+        <div class="upgrade-grid" id="upgrade-grid"></div>
+      </div>
+
+      <!-- Dawn Rogue 3-Choose-1 Parchment Drawer -->
+      <div id="dock-rogue" class="hidden">
+        <div class="rogue-header">
+          <div class="rogue-subtitle" id="rogue-subtitle">成功守住第 1 夜 · 选择 1 张黎明强化</div>
+        </div>
+        <div class="rogue-cards" id="rogue-cards"></div>
+        <div class="rogue-ad-row">
+          <button type="button" class="ad-action-btn" id="btn-ad-reroll">刷新词条 · 模拟激励</button>
+          <button type="button" class="ad-action-btn gold" id="btn-ad-take-all">三条全拿 · 模拟激励</button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Meta Ember Camp Modal -->
+    <div class="modal-backdrop hidden" id="meta-modal">
+      <div class="modal-card">
+        <div class="modal-head">
+          <h2 class="modal-title">火种营地</h2>
+          <span class="modal-ember-badge">火种 <strong id="meta-embers">25</strong></span>
+        </div>
+        <div class="meta-list" id="meta-list"></div>
+        <button class="cta-secondary" id="codex">遗物图鉴</button><button type="button" class="cta-primary" id="btn-close-meta">返回营地</button>
+      </div>
+    </div>
+
+    <!-- Simulated Voluntary Reward Ad Modal -->
+    <div class="modal-backdrop hidden" id="ad-modal">
+      <div class="modal-card ad-box">
+        <div class="ad-tag">自愿模拟激励位 · 零强制弹窗</div>
+        <div class="ad-title" id="ad-title">激励演示</div>
+        <div class="ad-timer" id="ad-timer">1.5s 后发放奖励</div>
+        <div class="ad-progress-track">
+          <div class="ad-progress-fill" id="ad-progress-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Victory / Defeat Modal -->
+    <div class="modal-backdrop hidden" id="result-modal">
+      <div class="modal-card">
+        <div class="result-badge" id="result-badge">守夜结算</div>
+        <h2 class="modal-title" id="result-title">结算标题</h2>
+        <p class="result-desc" id="result-desc"></p>
+        <div class="result-stats" id="result-stats"></div>
+        <div class="result-btns">
+          <button type="button" class="cta-primary" id="btn-result-primary">继续</button>
+          <button type="button" class="cta-secondary" id="btn-result-secondary">返回</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/assets.js"></script>
+  <script src="js/entities.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/camera.js"></script>
+  <script src="js/equipment.js"></script>
+  <script src="js/monsters.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/debug.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
